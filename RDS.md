@@ -6,6 +6,7 @@ https://github.com/akopytov/sysbench#linux
 
 ## Prepare
 [centos@ip-10-0-1-210 ~]$ sysbench oltp_read_write --table_size=50000000 --db-driver=mysql --mysql-db=benchmark --mysql-host=global-aurora-mysql56-instance-1.cwy629cxvxr9.ap-northeast-2.rds.amazonaws.com --mysql-user=sookim --mysql-password=zmffkdnemxla1! prepare
+
 sysbench 1.0.17 (using bundled LuaJIT 2.1.0-beta2)
 
 Creating table 'sbtest1'...
@@ -14,6 +15,7 @@ Creating a secondary index on 'sbtest1'...
 
 ## OLTP Run
 [centos@ip-10-0-1-210 ~]$ sysbench oltp_read_write --threads=2 --events=50000 --max-time=300  --db-driver=mysql --mysql-host=global-aurora-mysql56-instance-1.cwy629cxvxr9.ap-northeast-2.rds.amazonaws.com --mysql-db=benchmark --mysql-user=sookim --mysql-password=zmffkdnemxla1! run
+
 WARNING: --max-time is deprecated, use --time instead
 sysbench 1.0.17 (using bundled LuaJIT 2.1.0-beta2)
 
